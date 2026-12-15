@@ -1,65 +1,36 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
+// export const COLORS = {
+//   background: "#F1E9DE", // Natural Sand
+//   card: "#FFFAF3", // Warm Porcelain
+//   surface: "#E6D8C8", // Desert Beige
+//   accent: "#e60b3a", // Burnt Terracotta
+//   textPrimary: "#29221E",
+//   textSecondary: "#8C796B",
+//   textPill: "#755345",
+//   textOnAccent: "#FFFFFF",
+//   borderSubtle: "rgba(166, 95, 70, 0.16)",
+// };
 
-import '@/global.css';
+//dark theme
+// export const COLORS = {
+//   background: "#0F1215", // Midnight Slate
+//   card: "#1D2228", // Elevated Iron Blue-Grey
+//   surface: "#15191E", // Dark Harbor Surface
+//   accent: "#DCE2E8", // Soft Chalk Silver
+//   textPrimary: "#F2F5F8",
+//   textSecondary: "#929CA6",
+//   textPill: "#C8D0D8",
+//   textOnAccent: "#0F1215",
+//   borderSubtle: "rgba(220, 226, 232, 0.16)",
+// };
 
-import { Platform } from 'react-native';
-
-export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
-} as const;
-
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
-
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
-} as const;
-
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const COLORS = {
+  background: "#ECE7E1", // Warm Clay
+  card: "#F9F7F4", // Soft Chalk
+  surface: "#DFD8CF", // Raw Plaster
+  accent: "#0d8ae9", // Prussian Ink
+  textPrimary: "#182026",
+  textSecondary: "#687178",
+  textPill: "#1D3547",
+  textOnAccent: "#F7FAFC",
+  borderSubtle: "rgba(29, 53, 71, 0.16)",
+};
